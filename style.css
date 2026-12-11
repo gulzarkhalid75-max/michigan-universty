@@ -28,7 +28,10 @@ a {
     display: inline-block;
     width: 150px;
 }
-
+span{
+    display:inline-block;
+    width:60%;
+    height:100px;}
 main {
     width: 90%;
 }
